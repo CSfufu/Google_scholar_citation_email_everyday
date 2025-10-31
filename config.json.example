@@ -1,0 +1,9 @@
+{
+  "user_id": "YOUR_GOOGLE_SCHOLAR_ID",
+  "sender_email": "your_email@163.com",
+  "sender_password": "your_163_authorization_code",
+  "recipient_email": "recipient@example.com",
+  "use_serpapi": true,
+  "serpapi_key": "your_serpapi_key_optional"
+}
+
