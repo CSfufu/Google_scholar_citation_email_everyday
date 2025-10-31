@@ -220,9 +220,6 @@ echo $! > scheduler.pid
 - Google Scholar profile
 - SerpAPI key (optional but recommended)
 
-## License
-
-MIT License
 
 ## Contributing
 
